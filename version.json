@@ -1,0 +1,9 @@
+{
+    "version":  "1.0.0",
+    "downloadUrl":  "https://github.com/TachibanaKinako/PetitCrew/releases/latest/download/PetitCrew.exe",
+    "releaseUrl":  "https://github.com/TachibanaKinako/PetitCrew/releases/latest",
+    "sha256":  "7cd8470dbb11664a8bab3c8ddff1008f6475427f91b560286908d3bcf60c346f",
+    "size":  9274368,
+    "publishedAt":  "2026-12-22T23:40:42.0623986Z",
+    "notes":  "初回リリース版（チャットボット・自動更新対応）"
+}
